@@ -86,7 +86,7 @@ Thank you for using Laundry Assistant
 - [x] Stain removing tips
 
 ## Demo
-
+Video Link: https://youtu.be/FxAD9WntMU0
 
 ## MVP Scope
 
