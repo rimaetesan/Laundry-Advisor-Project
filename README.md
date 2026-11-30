@@ -43,13 +43,13 @@ If not installed, download a JDK from [https://www.oracle.com/java/technologies/
     java Main
 
 Optional:
-- Running it on IntelliJ IDEA
-  1- Open IntelliJ IDEA
-  2- Select File -> Open
-  3- Select the cloned LaundryAssistant Project
-  4- Make sure the JDK is configured
-  5- Open Main.java
-  6- Click the green run button.
+- Running it on IntelliJ IDEA :
+- Open IntelliJ IDEA
+- Select File -> Open
+- Select the cloned LaundryAssistant Project
+- Make sure the JDK is configured
+- Open Main.java
+- Click the green run button.
 
 ## Example run
 Welcome to Laundry Assistant
