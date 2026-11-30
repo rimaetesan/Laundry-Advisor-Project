@@ -78,12 +78,12 @@ Thank you for using Laundry Assistant
 
 ## Roadmap
 
-- [x]Class Initialization
-- [x]Implementing dirt level
-- [x]Implementing clothe type
-- [x]Implementing temperature
-- [x]Implementing color
-- [x]Stain removing tips
+- [x] Class Initialization
+- [x] Implementing dirt level
+- [x] Implementing clothe type
+- [x] Implementing temperature
+- [x] Implementing color
+- [x] Stain removing tips
 
 ## Demo
 
