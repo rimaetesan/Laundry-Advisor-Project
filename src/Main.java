@@ -51,4 +51,19 @@ void main() {
         default:
             println("Invalid selection.");
     }
+
+    String answer4 = readln("What color you are washing? A- whites, beige, very light shades B- dark colors(grey, black, dark shades) C- colorfull");
+    switch (answer4) {
+        case "A" :
+            println("Mostly use warm temperature. Make sure no other colors are mixed can cause color change. Bleach can be used on whites for sweat stains or greying(Careful with colors).");
+            break;
+        case "B" :
+            println("Wash inside-out to reduce friction and fading. Never use bleach containing detergent!!");
+            break;
+        case "C" :
+            println("Brand new jeans, reds can stain. Generally use cold wash. Never use bleach containing detergent!!");
+            break;
+        default:
+            println("Invalid selection.");
+    }
 }
