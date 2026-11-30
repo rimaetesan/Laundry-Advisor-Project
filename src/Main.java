@@ -1,3 +1,5 @@
+import static java.io.IO.readln;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
@@ -15,6 +17,21 @@ void main() {
             break;
         case "A" :
             println("Chose heavy mode");
+            break;
+        default:
+            println("Invalid selection");
+    }
+
+    String answer2 = readln("What type of clothes you have? A- daily clothes, jeans, towels B- Dress shirts, pants, workout clothes C- Large pieces, wool, silk clothes");
+    switch (answer2) {
+        case "A" :
+            println("Chose normal mode");
+            break;
+        case "B" :
+            println("Chose perm press mode");
+            break;
+        case "C" :
+            println("Chose delicates/ bulky mode");
             break;
         default:
             println("Invalid selection");
