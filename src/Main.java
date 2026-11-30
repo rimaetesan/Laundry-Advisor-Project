@@ -66,4 +66,22 @@ void main() {
         default:
             println("Invalid selection.");
     }
+
+    String answer5 = readln("What kind of stain you want to remove? A- Blood, sweat, dairy, mud B- Oil, grease, makeup C- coffee, tea, wine D- Dye, ink");
+    switch (answer5) {
+        case "D" :
+            println("Wash with cold water. Put a little rubbing alcohol or hand sanitizer on the stain.");
+            break;
+        case "A" :
+            println("Use soap and cold water. !!Heat will cause it to set!!");
+            break;
+        case "B" :
+            println("Use warm or hot water. Put a little dish soap directly to the stain then wash.");
+            break;
+        case "C" :
+            println("Soak the stain immediately. Use bleach for lighter colors if the stain won't come of.");
+            break;
+        default:
+            println("Invalid selection.");
+    }
 }
