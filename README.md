@@ -21,6 +21,72 @@ Input will be like multiple choice. Asking the user about their load, color of t
 - Language: Java
 - Libraries: Built in Java Scanner Lirary
 
+## Setup Instructions
+Requirments:
+- JDK 17 or later
+- Git
+- Terminal
+
+
+1- Clone repository
+  git clone https://github.com/rimaetesan/Laundry-Advisor-Project.git
+  cd LaundryAssistant
+  
+2- Check Java instalation. 
+  java -version
+  javac -version
+If not installed, download a JDK from [https://www.oracle.com/java/technologies/downloads/].
+
+3- Compile the program
+  Navigate to the directory that contains Main.java and run:
+    javac Main.java
+    java Main
+
+Optional:
+- Running it on IntelliJ IDEA
+  1- Open IntelliJ IDEA
+  2- Select File -> Open
+  3- Select the cloned LaundryAssistant Project
+  4- Make sure the JDK is configured
+  5- Open Main.java
+  6- Click the green run button.
+
+## Example run
+Welcome to Laundry Assistant
+
+How dirty your clothes are? A-Very dirty, has stains B-slightly, some workout clothes C- Not so much, just day to day
+Answer: //User Input
+// System Output
+
+What type of clothes you have? A- daily clothes, jeans, towels B- Dress shirts, pants, workout clothes C- Large pieces, wool, silk clothes
+Answer: //User Input
+// System Output
+
+What kind of fabric your load contains? A- jeans, wool, silk, lace B- workout clothes, knits C- 100% cotton towels, sheets
+Answer: //User Input
+// System Output
+
+What color you are washing? A- whites, beige, very light shades B- dark colors(grey, black, dark shades) C- colorfull
+Answer: //User Input
+// System Output
+
+What kind of stain you want to remove? A- Blood, sweat, dairy, mud B- Oil, grease, makeup C- coffee, tea, wine D- Dye, ink
+Answer: //User Input
+// System Output
+
+Thank you for using Laundry Assistant
+
+## Roadmap
+
+- [x]Class Initialization
+- [x]Implementing dirt level
+- [x]Implementing clothe type
+- [x]Implementing temperature
+- [x]Implementing color
+- [x]Stain removing tips
+
+## Demo
+
 
 ## MVP Scope
 
@@ -31,7 +97,7 @@ Input will be like multiple choice. Asking the user about their load, color of t
   3. Fabric and clothing type
   4. Dirt level
 - Input validation: Checking if the input is valid or not.
-- Building logic and displaying the recommendation.
+- Building logic and displaying the recommendations.
 
 ## Future Plans
 
