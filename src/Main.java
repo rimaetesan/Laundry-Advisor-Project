@@ -36,4 +36,19 @@ void main() {
         default:
             println("Invalid selection");
     }
+
+    String answer3 = readln("What kind of fabric your load contains? A- jeans, wool, silk, lace B- workout clothes, knits C- 100% cotton towels, sheets");
+    switch (answer3) {
+        case "A" :
+            println("Chose cold wash");
+            break;
+        case "B" :
+            println("Chose warm wash");
+            break;
+        case "C" :
+            println("Chose hot wash. !!Don't choose if your clothes are blend with synthetics, wool, silk!!");
+            break;
+        default:
+            println("Invalid selection.");
+    }
 }
